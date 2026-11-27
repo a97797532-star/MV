@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="theme-color" content="#0a101b" />
+  <title>REAL-IAD | 5-View AI Inspection Studio</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <section id="intro" class="intro-screen" aria-label="제조 5시점 AI 검사 인트로">
+    <div class="intro-noise"></div>
+    <div class="intro-top">
+      <div class="intro-mark"><span class="brand-cube">✥</span><span>REAL<span class="accent">—</span>IAD</span><small>/ VISION SYSTEMS</small></div>
+      <span class="intro-id">INDUSTRIAL VISION <span class="sep">/</span> BUILD 01</span>
+    </div>
+    <div class="intro-content">
+      <div class="intro-copy">
+        <div class="eyebrow"><span class="teal-pip"></span> THE FIVE-VIEW INSPECTION EXPERIENCE <span class="thin-line"></span></div>
+        <div class="vertical-title">FIVE VIEWS.<br/><span>ONE DECISION.</span></div>
+        <h1>다섯 방향에서 바라보고,<br/><strong>하나의 기준으로 판정하다.</strong></h1>
+        <p>Real-IAD 기반 제조 외관검사. 다중 시점 이미지 분석부터 이상 위치 시각화와 결함 검출까지, 한 화면에서.</p>
+        <div class="intro-buttons">
+          <button type="button" id="intro-start" class="btn btn-primary big"><span class="play-arrow">▶</span> 5시점 검사 시퀀스 체험</button>
+          <button type="button" id="intro-skip" class="btn btn-ghost big">검사 화면 바로 열기 <span>↗</span></button>
+        </div>
+        <div class="intro-disclaimer"><span class="pill-dot"></span> VISUAL DEMONSTRATION <span class="line-v"></span> 실제 모델 추론 아님</div>
+      </div>
+      <div class="cinema-wrap">
+        <div id="scanner-scene" class="scanner-scene">
+          <img src="./assets/inspection-cell.gif" alt="중앙 금속 브래킷을 다섯 산업용 카메라가 둘러싼 검사 장비 시안" />
+          <div class="scene-grid" aria-hidden="true"></div>
+          <div class="focus-lock focus-tl"></div><div class="focus-lock focus-tr"></div><div class="focus-lock focus-bl"></div><div class="focus-lock focus-br"></div>
+          <div class="light-beam" aria-hidden="true"></div>
+          <div class="scan-horizontal" aria-hidden="true"></div>
+          <div class="object-target" aria-hidden="true"></div>
+          <div class="cam-pip pos-1">C1</div><div class="cam-pip pos-2">C2</div><div class="cam-pip pos-3">C3</div><div class="cam-pip pos-4">C4</div><div class="cam-pip pos-5">C5</div>
+          <div class="scene-topline">LIVE SCAN COMPOSITION <span>● 5 OPTICAL CHANNELS</span></div>
+          <div id="scene-bottomline" class="scene-bottomline">SCANNER READY <span>00 / 05</span></div>
+        </div>
+        <div class="scene-bottom">
+          <div><span class="live-indicator"></span><strong>FIVE-CAMERA INSPECTION CELL</strong><span class="light-separator">/</span> SYSTEM DEMO</div>
+          <div class="scene-counter"><span id="intro-progress-number">00</span> <span>/</span> 100</div>
+        </div>
+        <div class="progress-track"><div id="intro-progress" class="progress-fill"></div></div>
+        <div class="camera-sequence" id="camera-sequence" aria-label="다섯 시점 상태"><span>C1</span><span>C2</span><span>C3</span><span>C4</span><span>C5</span></div>
+      </div>
+    </div>
+    <div class="intro-footer"><span>PRECISION · TRACEABILITY · HUMAN-IN-THE-LOOP</span><span>MADE FOR REAL-IAD / MULTI-VIEW QUALITY INSPECTION</span></div>
+  </section>
+
+  <div id="workspace" class="workspace hidden">
+    <aside class="sidebar">
+      <div class="side-brand"><span class="brand-cube">✥</span><span><strong>REAL<span class="accent">—</span>IAD</strong><small>INSPECTION STUDIO</small></span></div>
+      <div class="sidebar-section-name">OPERATIONS</div>
+      <nav class="side-nav" aria-label="메뉴">
+        <button class="nav-button active" data-page="inspect"><span class="nav-icon">▣</span> AI 검사 스튜디오</button>
+        <button class="nav-button" data-page="history"><span class="nav-icon">◷</span> 검사 이력</button>
+        <button class="nav-button" data-page="system"><span class="nav-icon">⌘</span> 시스템 연결</button>
+      </nav>
+      <div class="sidebar-status">
+        <div class="mono-label">SYSTEM ENVIRONMENT</div>
+        <div class="sidebar-row"><span>실행 모드</span><strong class="flag-amber">SIMULATION</strong></div>
+        <div class="sidebar-row"><span>비전 채널</span><strong>5 / 5</strong></div>
+        <div class="sidebar-row"><span>모델 추론</span><strong class="muted">미연결</strong></div>
+        <button id="back-intro" class="btn sidebar-intro">↶ 인트로 다시 보기</button>
+      </div>
+    </aside>
+    <div class="work-area">
+      <header class="work-header">
+        <div class="breadcrumb">REAL-IAD <span>/</span> <strong id="breadcrumb-page">AI INSPECTION STUDIO</strong></div>
+        <div class="header-items"><span class="environment-chip">● DEMO MODE</span><span id="server-mini" class="server-mini">● API 미확인</span><span id="clock" class="mono-clock">--:--:--</span></div>
+      </header>
+      <main class="page-container">
+        <section id="page-inspect" class="page active">
+          <div class="page-head"><div><div class="small-kicker">VISION INSPECTION / MULTI-CAMERA WORKSPACE</div><h2>AI 외관검사 스튜디오 <span class="h-title-tail">/ INSPECTION 01</span></h2><p>5개 시점을 선택해 검사 흐름과 결과 시각화를 체험합니다. 모든 데모 수치는 모의 데이터입니다.</p></div><button type="button" id="restart-demo" class="btn btn-outline">↻ 검사 초기화</button></div>
+          <div class="operation-bar">
+            <div class="bar-field"><span>PRODUCT</span><div class="product-title">▧ <strong>금속 브래킷</strong> <small>DEMO OBJECT</small></div></div>
+            <div class="bar-separator"></div>
+            <div class="bar-field scenario-field"><label for="scenario">DEMO SCENARIO</label><select id="scenario"><option value="ng">C3 표면 결함 (NG)</option><option value="ok">전 시점 정상 (OK)</option></select></div>
+            <div class="operation-spacer"></div><div class="operation-note"><span class="note-dot"></span> 실제 AI 분석이 아닌 UI 동작 시연</div>
+            <button type="button" id="run-demo" class="btn btn-primary">▶ 검사 시뮬레이션</button>
+          </div>
+          <div class="main-grid">
+            <div class="left-column">
+              <section class="surface film-panel">
+                <div class="panel-heading"><div><span class="heading-index">01</span><strong>5시점 카메라 스트립</strong><small>CAMERA INPUTS / C1–C5</small></div><span id="channel-readout" class="mono-pill">05 CHANNELS</span></div>
+                <div id="camera-strip" class="view-strip"></div>
+                <div class="film-note"><span>↳</span> 기본 이미지는 연출용 공통 샘플입니다. 실제 5시점 촬영 데이터가 아닙니다. 각 시점에 실제 이미지를 넣을 수 있습니다.</div>
+              </section>
+              <section class="surface analysis-panel">
+                <div class="panel-heading"><div><span class="heading-index">02</span><strong>선택 시점 상세 분석</strong><small id="selected-camera-label">CURRENT VIEW / C3</small></div><div class="view-actions"><button id="upload-view" class="btn btn-sm btn-outline">⇧ 이미지 업로드</button><button id="remove-view" class="btn btn-sm btn-quiet">이미지 제거</button><input id="file-input" type="file" accept="image/*" hidden /></div></div>
+                <div class="analysis-grid">
+                  <div class="analysis-visual">
+                    <div class="visual-title"><span>01 — ORIGINAL INPUT</span><span id="origin-tag" class="visual-tag">DEMO SAMPLE</span></div>
+                    <div class="image-surface"><img id="analysis-image" src="./assets/inspection-cell-still.png" alt="선택된 카메라의 샘플 검사 이미지"/><div class="analysis-crosshair"></div><div class="visual-corner vtl"></div><div class="visual-corner vtr"></div><div class="visual-corner vbl"></div><div class="visual-corner vbr"></div></div>
+                  </div>
+                  <div class="analysis-visual">
+                    <div class="visual-title"><span>02 — ANOMALY MAP</span><span class="visual-tag">SIMULATED</span></div>
+                    <div id="heatmap-stage" class="image-surface mapped"><img id="heatmap-image" src="./assets/inspection-cell-still.png" alt="이상 점수 시각화용 검사 샘플"/><div id="heatmap-overlay" class="heatmap-overlay"></div><div class="heatmap-bottom">LOW <span class="heat-gradient"></span> HIGH</div></div>
+                  </div>
+                  <div class="analysis-visual">
+                    <div class="visual-title"><span>03 — DEFECT LOCALIZATION</span><span class="visual-tag">SIMULATED</span></div>
+                    <div id="detect-stage" class="image-surface"><img id="detect-image" src="./assets/inspection-cell-still.png" alt="결함 위치 예시용 검사 샘플"/><div id="defect-box" class="defect-box"><span>Surface scratch · DEMO</span></div><div class="detect-guide">DEMO BOUNDING BOX</div></div>
+                  </div>
+                </div>
+                <div id="upload-warning" class="upload-warning hidden">선택 시점에 이미지를 업로드했습니다. 실제 추론 API가 연결되지 않았으므로 업로드한 이미지에 대한 히트맵·결함 박스는 표시하지 않습니다.</div>
+              </section>
+              <section class="surface status-panel"><div class="panel-heading"><div><span class="heading-index">03</span><strong>시점별 검사 요약</strong><small>SCORE SUMMARY / MOCK DATA</small></div><span class="subtle">THRESHOLD = 0.60 (DEMO)</span></div><div id="score-grid" class="score-grid"></div></section>
+            </div>
+            <aside class="right-column">
+              <section class="surface result-panel"><div class="panel-heading"><div><span class="heading-index">04</span><strong>통합 판정</strong><small>FIVE-VIEW DECISION</small></div><span class="demo-pill">MOCK</span></div>
+                <div id="result-state" class="result-state ready"><div id="result-icon" class="result-icon">◎</div><div><div id="result-label" class="result-label">검사 대기</div><div id="result-subtitle" class="result-subtitle">모의 검사를 실행하세요</div></div></div>
+                <div class="result-facts"><div><span>현재 시점</span><strong id="current-view">C3</strong></div><div><span>선택 시점 점수</span><strong id="selected-score">—</strong></div><div><span>최대 이상 점수</span><strong id="max-score">—</strong></div><div><span>감지된 결함</span><strong id="defect-count">—</strong></div><div><span>판정 기준</span><strong>0.60 · 데모</strong></div></div>
+                <div class="result-footer"><span>ⓘ 데모 결과는 실제 품질 판정에 사용할 수 없습니다.</span></div>
+              </section>
+              <section class="surface mini-sequence"><div class="panel-heading"><div><span class="heading-index">05</span><strong>검사 진행</strong></div></div><div id="scan-steps" class="scan-steps"><span>C1</span><span>C2</span><span>C3</span><span>C4</span><span>C5</span></div><div id="scan-progress-caption" class="scan-progress-caption">READY / AWAITING DEMO</div><div class="thin-progress"><div id="scan-progress" class="thin-progress-fill"></div></div></section>
+              <section class="surface model-panel"><div class="panel-heading"><div><span class="heading-index">06</span><strong>AI 파이프라인</strong></div></div><div class="pipeline-row"><span class="pipe-icon">◎</span><div><strong>이상 탐지</strong><small>HVQ-Trans 등 · 선택 예정</small></div><span class="unavailable">미연결</span></div><div class="pipeline-row"><span class="pipe-icon">▣</span><div><strong>객체 검출</strong><small>RT-DETRv2 등 · 선택 예정</small></div><span class="unavailable">미연결</span></div><p>모델 실행 API가 확인되면 이 영역에 실제 상태와 예측 결과를 연동합니다.</p></section>
+            </aside>
+          </div>
+        </section>
+        <section id="page-history" class="page"><div class="page-head"><div><div class="small-kicker">INSPECTION RECORDS / LOCAL DEMO</div><h2>검사 이력</h2><p>브라우저에서 진행한 모의 검사 이력입니다. DB에 저장된 실제 데이터가 아닙니다.</p></div><button id="clear-history" class="btn btn-outline">모의 이력 지우기</button></div><div class="surface history-panel"><div class="panel-heading"><div><span class="heading-index">01</span><strong>로컬 시뮬레이션 기록</strong></div><span class="demo-pill">DEMO ONLY</span></div><div id="history-list" class="history-list"></div></div></section>
+        <section id="page-system" class="page"><div class="page-head"><div><div class="small-kicker">CONNECTIVITY / API DIAGNOSTICS</div><h2>시스템 연결</h2><p>FastAPI 서버의 OpenAPI 스키마만 조회합니다. AI 검사 요청은 아직 실행하지 않습니다.</p></div></div><div class="system-layout"><div class="surface system-panel"><div class="panel-heading"><div><span class="heading-index">01</span><strong>FastAPI 연결 테스트</strong></div><span id="server-status-badge" class="unknown-badge">미확인</span></div><label class="system-label" for="backend-url">서버 주소</label><div class="system-input"><input id="backend-url" value="http://192.168.20.164:8000" spellcheck="false"/><button id="check-server" class="btn btn-primary">연결 테스트</button></div><p id="connection-output" class="connection-output">서버 상태를 확인하려면 연결 테스트를 누르세요.</p><div class="system-help">Vite 서버에서 실행하면 <code>/backend/openapi.json</code> 프록시를 사용합니다. 직접 HTML로 열 때는 서버 CORS 설정에 따라 연결이 제한될 수 있습니다.</div></div><div class="surface endpoints-panel"><div class="panel-heading"><div><span class="heading-index">02</span><strong>API 엔드포인트</strong></div><span class="mono-pill">READ ONLY</span></div><div id="endpoint-list">서버 연결 테스트 후 표시됩니다.</div></div></div><div class="system-footnote">실제 검사 기능을 연결하려면 서버의 요청 필드, 이미지 업로드 형식, 응답 JSON, 모델 실행 가능 여부를 확인해야 합니다. 이 기본판에서는 실제 AI 판정을 생성하지 않습니다.</div></section>
+      </main>
+      <footer class="work-footer"><span>REAL-IAD / FIVE-VIEW MANUFACTURING INSPECTION</span><span>PROTOTYPE v1.0 · ALL DEMO SCORES ARE SYNTHETIC</span></footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>

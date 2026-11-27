@@ -1,0 +1,32 @@
+{
+  "tooling_version": "MV_TEAM_DATA_TOOLS_v2",
+  "required_existing_code_sha256": {
+    "pyproject.toml": "f76eb215e6d0578dd4d1c2290d7d2d1b458d2b45f5bfe583eb104205221335bb",
+    "uv.lock": "1370be94aad3bb25c53b5b4bf945dc562508671a57116587ec2b70a2d6a66b32",
+    "mv_analysis/crop_manifest.py": "a917d23dedbd4d370bf22e937b95d8d03a598883a32787b42afc79e54ea29599",
+    "mv_analysis/data/__init__.py": "e78934be32f637fd3a9dce2a10e672574f92108cb953aa057fb73826566f8226",
+    "mv_analysis/data/manifest.py": "8e3544216450f44445f5bb9e78e6f0ad20b3be09b9786fe81f979df3c8d5dc18",
+    "mv_analysis/data/targets.py": "2bafa14a67aba5f28c598eaa559538385ade3a68604566c0f786f2c570c3d29a",
+    "mv_analysis/data/datasets.py": "d6de376a13bfbaa886f359f54e2a1e3c396d3f540aa0426b73cb36213504e9b4",
+    "mv_analysis/data/adapters.py": "ba003480e2e660b359cfa93052475090e789849fec7a6ba56609350a9dce4fa2",
+    "mv_analysis/data/collate.py": "1d175ec59ba812741c252bedcac899ff3e6be91ce864d1f61a316f5798e39ba6",
+    "mv_analysis/experiments/geometry.py": "8c5c9ece55b9eb1f8df4c0723b183691bf2fd80865b939487b3e76fd942cd25b"
+  },
+  "new_files_sha256": {
+    "mv_analysis/data/team_release.py": "d9c09ce312e260d9f6cbf7c0d01dafe8464b61ee2dd006e24ef6e3393d60ff15",
+    "mv_analysis/data/release_builder.py": "5b0554149301e4f5561116028f1db70143ff67cee8dc095095e5af60881dfc71",
+    "mv_analysis/data/team_release_v2.py": "5da111caa3e28d446d57d4b0542888301f006c71397ea4070c02558d9ec8722b",
+    "mv_analysis/data/release_smoke_v2.py": "00e749cf5fb7baaa291fd3419213d2f66be5eb8023cdbf5d863c98720086da3d",
+    "scripts/team_data_release.py": "0da2f4333ebabbcb08c3fdaaa13e246859586eecd6afcc672bd7be7e4e8a25f8",
+    "scripts/package_team_data_tools.py": "f8fe1a9c81b1df7131513bc2b9f1329ac69f5363245afd53e86866e04d9d334a",
+    "tests/test_team_data_release.py": "f0da6129db7ee96715049274d52e0a38c4b0bf651adda7642da3fccd4639458e",
+    "tests/test_team_data_release_v2.py": "dc2767f43396859eede473d5af4abc53b143e3d31e2844318c3f12d1dec3a90b",
+    "docs/data/README_DATA_TEMPLATE.md": "03ce6236c5199b73f0236dba0d9182ced3da7a264c4f9fc4e3bafc04ef2f7465",
+    "docs/data/archive/README_DATA_v1.md": "fbe533216744db55b58872d80804427354c0c28a09fa37f4577392d3c8fee3af",
+    "docs/data/MANIFEST_SCHEMA.md": "0058f9d12c54185f5faf8e6e8d79f6ea5fa7411f7a1f671830b07771de76579d",
+    "docs/data/DATA_LOADER_GUIDE.md": "e6d4b1aeaec465bdb156f868ed6103380c04f25258ddbf8fb3098d425b031f66"
+  },
+  "original_data_included": false,
+  "existing_files_overwritten": false,
+  "dependencies_changed": false
+}

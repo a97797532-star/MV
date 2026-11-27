@@ -1,0 +1,707 @@
+[
+  {
+    "name": "audiojack/BX",
+    "category": "audiojack",
+    "defect_type": "BX"
+  },
+  {
+    "name": "audiojack/HS",
+    "category": "audiojack",
+    "defect_type": "HS"
+  },
+  {
+    "name": "audiojack/QS",
+    "category": "audiojack",
+    "defect_type": "QS"
+  },
+  {
+    "name": "audiojack/ZW",
+    "category": "audiojack",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "bottle_cap/AK",
+    "category": "bottle_cap",
+    "defect_type": "AK"
+  },
+  {
+    "name": "bottle_cap/HS",
+    "category": "bottle_cap",
+    "defect_type": "HS"
+  },
+  {
+    "name": "bottle_cap/QS",
+    "category": "bottle_cap",
+    "defect_type": "QS"
+  },
+  {
+    "name": "bottle_cap/ZW",
+    "category": "bottle_cap",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "button_battery/AK",
+    "category": "button_battery",
+    "defect_type": "AK"
+  },
+  {
+    "name": "button_battery/CH",
+    "category": "button_battery",
+    "defect_type": "CH"
+  },
+  {
+    "name": "button_battery/HS",
+    "category": "button_battery",
+    "defect_type": "HS"
+  },
+  {
+    "name": "button_battery/ZW",
+    "category": "button_battery",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "end_cap/HS",
+    "category": "end_cap",
+    "defect_type": "HS"
+  },
+  {
+    "name": "end_cap/PS",
+    "category": "end_cap",
+    "defect_type": "PS"
+  },
+  {
+    "name": "end_cap/QS",
+    "category": "end_cap",
+    "defect_type": "QS"
+  },
+  {
+    "name": "end_cap/ZW",
+    "category": "end_cap",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "eraser/AK",
+    "category": "eraser",
+    "defect_type": "AK"
+  },
+  {
+    "name": "eraser/HS",
+    "category": "eraser",
+    "defect_type": "HS"
+  },
+  {
+    "name": "eraser/QS",
+    "category": "eraser",
+    "defect_type": "QS"
+  },
+  {
+    "name": "eraser/ZW",
+    "category": "eraser",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "fire_hood/AK",
+    "category": "fire_hood",
+    "defect_type": "AK"
+  },
+  {
+    "name": "fire_hood/HS",
+    "category": "fire_hood",
+    "defect_type": "HS"
+  },
+  {
+    "name": "fire_hood/QS",
+    "category": "fire_hood",
+    "defect_type": "QS"
+  },
+  {
+    "name": "fire_hood/ZW",
+    "category": "fire_hood",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "mint/QS",
+    "category": "mint",
+    "defect_type": "QS"
+  },
+  {
+    "name": "mint/YW",
+    "category": "mint",
+    "defect_type": "YW"
+  },
+  {
+    "name": "mint/ZW",
+    "category": "mint",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "mounts/AK",
+    "category": "mounts",
+    "defect_type": "AK"
+  },
+  {
+    "name": "mounts/QS",
+    "category": "mounts",
+    "defect_type": "QS"
+  },
+  {
+    "name": "mounts/ZW",
+    "category": "mounts",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "pcb/HS",
+    "category": "pcb",
+    "defect_type": "HS"
+  },
+  {
+    "name": "pcb/QS",
+    "category": "pcb",
+    "defect_type": "QS"
+  },
+  {
+    "name": "pcb/YW",
+    "category": "pcb",
+    "defect_type": "YW"
+  },
+  {
+    "name": "pcb/ZW",
+    "category": "pcb",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "phone_battery/AK",
+    "category": "phone_battery",
+    "defect_type": "AK"
+  },
+  {
+    "name": "phone_battery/HS",
+    "category": "phone_battery",
+    "defect_type": "HS"
+  },
+  {
+    "name": "phone_battery/PS",
+    "category": "phone_battery",
+    "defect_type": "PS"
+  },
+  {
+    "name": "phone_battery/ZW",
+    "category": "phone_battery",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "plastic_nut/AK",
+    "category": "plastic_nut",
+    "defect_type": "AK"
+  },
+  {
+    "name": "plastic_nut/HS",
+    "category": "plastic_nut",
+    "defect_type": "HS"
+  },
+  {
+    "name": "plastic_nut/QS",
+    "category": "plastic_nut",
+    "defect_type": "QS"
+  },
+  {
+    "name": "plastic_nut/ZW",
+    "category": "plastic_nut",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "plastic_plug/AK",
+    "category": "plastic_plug",
+    "defect_type": "AK"
+  },
+  {
+    "name": "plastic_plug/HS",
+    "category": "plastic_plug",
+    "defect_type": "HS"
+  },
+  {
+    "name": "plastic_plug/QS",
+    "category": "plastic_plug",
+    "defect_type": "QS"
+  },
+  {
+    "name": "plastic_plug/ZW",
+    "category": "plastic_plug",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "porcelain_doll/CH",
+    "category": "porcelain_doll",
+    "defect_type": "CH"
+  },
+  {
+    "name": "porcelain_doll/HS",
+    "category": "porcelain_doll",
+    "defect_type": "HS"
+  },
+  {
+    "name": "porcelain_doll/ZW",
+    "category": "porcelain_doll",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "regulator/AK",
+    "category": "regulator",
+    "defect_type": "AK"
+  },
+  {
+    "name": "regulator/HS",
+    "category": "regulator",
+    "defect_type": "HS"
+  },
+  {
+    "name": "regulator/QS",
+    "category": "regulator",
+    "defect_type": "QS"
+  },
+  {
+    "name": "regulator/ZW",
+    "category": "regulator",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "rolled_strip_base/AK",
+    "category": "rolled_strip_base",
+    "defect_type": "AK"
+  },
+  {
+    "name": "rolled_strip_base/QS",
+    "category": "rolled_strip_base",
+    "defect_type": "QS"
+  },
+  {
+    "name": "rolled_strip_base/ZW",
+    "category": "rolled_strip_base",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "sim_card_set/CH",
+    "category": "sim_card_set",
+    "defect_type": "CH"
+  },
+  {
+    "name": "sim_card_set/HS",
+    "category": "sim_card_set",
+    "defect_type": "HS"
+  },
+  {
+    "name": "sim_card_set/ZW",
+    "category": "sim_card_set",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "switch/HS",
+    "category": "switch",
+    "defect_type": "HS"
+  },
+  {
+    "name": "switch/QS",
+    "category": "switch",
+    "defect_type": "QS"
+  },
+  {
+    "name": "switch/ZW",
+    "category": "switch",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "tape/HS",
+    "category": "tape",
+    "defect_type": "HS"
+  },
+  {
+    "name": "tape/PS",
+    "category": "tape",
+    "defect_type": "PS"
+  },
+  {
+    "name": "tape/QS",
+    "category": "tape",
+    "defect_type": "QS"
+  },
+  {
+    "name": "tape/ZW",
+    "category": "tape",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "terminalblock/AK",
+    "category": "terminalblock",
+    "defect_type": "AK"
+  },
+  {
+    "name": "terminalblock/QS",
+    "category": "terminalblock",
+    "defect_type": "QS"
+  },
+  {
+    "name": "terminalblock/ZW",
+    "category": "terminalblock",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "toothbrush/CH",
+    "category": "toothbrush",
+    "defect_type": "CH"
+  },
+  {
+    "name": "toothbrush/QS",
+    "category": "toothbrush",
+    "defect_type": "QS"
+  },
+  {
+    "name": "toothbrush/ZW",
+    "category": "toothbrush",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "toy/AK",
+    "category": "toy",
+    "defect_type": "AK"
+  },
+  {
+    "name": "toy/HS",
+    "category": "toy",
+    "defect_type": "HS"
+  },
+  {
+    "name": "toy/QS",
+    "category": "toy",
+    "defect_type": "QS"
+  },
+  {
+    "name": "toy/ZW",
+    "category": "toy",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "toy_brick/AK",
+    "category": "toy_brick",
+    "defect_type": "AK"
+  },
+  {
+    "name": "toy_brick/HS",
+    "category": "toy_brick",
+    "defect_type": "HS"
+  },
+  {
+    "name": "toy_brick/QS",
+    "category": "toy_brick",
+    "defect_type": "QS"
+  },
+  {
+    "name": "toy_brick/ZW",
+    "category": "toy_brick",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "transistor1/BX",
+    "category": "transistor1",
+    "defect_type": "BX"
+  },
+  {
+    "name": "transistor1/QS",
+    "category": "transistor1",
+    "defect_type": "QS"
+  },
+  {
+    "name": "transistor1/ZW",
+    "category": "transistor1",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "u_block/CH",
+    "category": "u_block",
+    "defect_type": "CH"
+  },
+  {
+    "name": "u_block/HS",
+    "category": "u_block",
+    "defect_type": "HS"
+  },
+  {
+    "name": "u_block/QS",
+    "category": "u_block",
+    "defect_type": "QS"
+  },
+  {
+    "name": "u_block/ZW",
+    "category": "u_block",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "usb/BX",
+    "category": "usb",
+    "defect_type": "BX"
+  },
+  {
+    "name": "usb/HS",
+    "category": "usb",
+    "defect_type": "HS"
+  },
+  {
+    "name": "usb/QS",
+    "category": "usb",
+    "defect_type": "QS"
+  },
+  {
+    "name": "usb/ZW",
+    "category": "usb",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "usb_adaptor/AK",
+    "category": "usb_adaptor",
+    "defect_type": "AK"
+  },
+  {
+    "name": "usb_adaptor/CH",
+    "category": "usb_adaptor",
+    "defect_type": "CH"
+  },
+  {
+    "name": "usb_adaptor/HS",
+    "category": "usb_adaptor",
+    "defect_type": "HS"
+  },
+  {
+    "name": "usb_adaptor/ZW",
+    "category": "usb_adaptor",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "vcpill/AK",
+    "category": "vcpill",
+    "defect_type": "AK"
+  },
+  {
+    "name": "vcpill/HS",
+    "category": "vcpill",
+    "defect_type": "HS"
+  },
+  {
+    "name": "vcpill/QS",
+    "category": "vcpill",
+    "defect_type": "QS"
+  },
+  {
+    "name": "vcpill/ZW",
+    "category": "vcpill",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "wooden_beads/AK",
+    "category": "wooden_beads",
+    "defect_type": "AK"
+  },
+  {
+    "name": "wooden_beads/HS",
+    "category": "wooden_beads",
+    "defect_type": "HS"
+  },
+  {
+    "name": "wooden_beads/QS",
+    "category": "wooden_beads",
+    "defect_type": "QS"
+  },
+  {
+    "name": "wooden_beads/ZW",
+    "category": "wooden_beads",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "woodstick/AK",
+    "category": "woodstick",
+    "defect_type": "AK"
+  },
+  {
+    "name": "woodstick/HS",
+    "category": "woodstick",
+    "defect_type": "HS"
+  },
+  {
+    "name": "woodstick/QS",
+    "category": "woodstick",
+    "defect_type": "QS"
+  },
+  {
+    "name": "woodstick/ZW",
+    "category": "woodstick",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "zipper/BX",
+    "category": "zipper",
+    "defect_type": "BX"
+  },
+  {
+    "name": "zipper/PS",
+    "category": "zipper",
+    "defect_type": "PS"
+  },
+  {
+    "name": "zipper/QS",
+    "category": "zipper",
+    "defect_type": "QS"
+  },
+  {
+    "name": "zipper/ZW",
+    "category": "zipper",
+    "defect_type": "ZW"
+  },
+  {
+    "name": "audiojack/OK",
+    "category": "audiojack",
+    "defect_type": "OK"
+  },
+  {
+    "name": "bottle_cap/OK",
+    "category": "bottle_cap",
+    "defect_type": "OK"
+  },
+  {
+    "name": "button_battery/OK",
+    "category": "button_battery",
+    "defect_type": "OK"
+  },
+  {
+    "name": "end_cap/OK",
+    "category": "end_cap",
+    "defect_type": "OK"
+  },
+  {
+    "name": "eraser/OK",
+    "category": "eraser",
+    "defect_type": "OK"
+  },
+  {
+    "name": "fire_hood/OK",
+    "category": "fire_hood",
+    "defect_type": "OK"
+  },
+  {
+    "name": "mint/OK",
+    "category": "mint",
+    "defect_type": "OK"
+  },
+  {
+    "name": "mounts/OK",
+    "category": "mounts",
+    "defect_type": "OK"
+  },
+  {
+    "name": "pcb/OK",
+    "category": "pcb",
+    "defect_type": "OK"
+  },
+  {
+    "name": "phone_battery/OK",
+    "category": "phone_battery",
+    "defect_type": "OK"
+  },
+  {
+    "name": "plastic_nut/OK",
+    "category": "plastic_nut",
+    "defect_type": "OK"
+  },
+  {
+    "name": "plastic_plug/OK",
+    "category": "plastic_plug",
+    "defect_type": "OK"
+  },
+  {
+    "name": "porcelain_doll/OK",
+    "category": "porcelain_doll",
+    "defect_type": "OK"
+  },
+  {
+    "name": "regulator/OK",
+    "category": "regulator",
+    "defect_type": "OK"
+  },
+  {
+    "name": "rolled_strip_base/OK",
+    "category": "rolled_strip_base",
+    "defect_type": "OK"
+  },
+  {
+    "name": "sim_card_set/OK",
+    "category": "sim_card_set",
+    "defect_type": "OK"
+  },
+  {
+    "name": "switch/OK",
+    "category": "switch",
+    "defect_type": "OK"
+  },
+  {
+    "name": "tape/OK",
+    "category": "tape",
+    "defect_type": "OK"
+  },
+  {
+    "name": "terminalblock/OK",
+    "category": "terminalblock",
+    "defect_type": "OK"
+  },
+  {
+    "name": "toothbrush/OK",
+    "category": "toothbrush",
+    "defect_type": "OK"
+  },
+  {
+    "name": "toy/OK",
+    "category": "toy",
+    "defect_type": "OK"
+  },
+  {
+    "name": "toy_brick/OK",
+    "category": "toy_brick",
+    "defect_type": "OK"
+  },
+  {
+    "name": "transistor1/OK",
+    "category": "transistor1",
+    "defect_type": "OK"
+  },
+  {
+    "name": "u_block/OK",
+    "category": "u_block",
+    "defect_type": "OK"
+  },
+  {
+    "name": "usb/OK",
+    "category": "usb",
+    "defect_type": "OK"
+  },
+  {
+    "name": "usb_adaptor/OK",
+    "category": "usb_adaptor",
+    "defect_type": "OK"
+  },
+  {
+    "name": "vcpill/OK",
+    "category": "vcpill",
+    "defect_type": "OK"
+  },
+  {
+    "name": "wooden_beads/OK",
+    "category": "wooden_beads",
+    "defect_type": "OK"
+  },
+  {
+    "name": "woodstick/OK",
+    "category": "woodstick",
+    "defect_type": "OK"
+  },
+  {
+    "name": "zipper/OK",
+    "category": "zipper",
+    "defect_type": "OK"
+  }
+]

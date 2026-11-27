@@ -4,12 +4,34 @@ version = "0.1.0"
 description = "Reproducible five-view inspection experiment environment"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-  "torch", "torchvision", "numpy", "scipy", "scikit-learn", "pandas",
-  "Pillow", "opencv-python", "matplotlib", "seaborn", "tqdm", "PyYAML",
-  "psutil", "timm", "einops", "transformers", "safetensors",
-  "torchmetrics", "pycocotools",
-  "openai", "pydantic", "python-dotenv", "fastapi", "uvicorn",
-  "sqlalchemy", "aiosqlite", "streamlit", "plotly",
+  "torch",
+  "torchvision",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "pandas",
+  "Pillow",
+  "opencv-python",
+  "matplotlib",
+  "seaborn",
+  "tqdm",
+  "PyYAML",
+  "psutil",
+  "timm",
+  "einops",
+  "transformers",
+  "safetensors",
+  "torchmetrics",
+  "pycocotools",
+  "openai",
+  "pydantic",
+  "python-dotenv",
+  "fastapi",
+  "uvicorn",
+  "sqlalchemy",
+  "aiosqlite",
+  "streamlit",
+  "plotly",
 ]
 [tool.uv]
 package = false
@@ -22,6 +44,11 @@ torchvision = { index = "pytorch-cpu" }
 name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"
 explicit = true
+
+[tool.uv.workspace]
+members = [
+    "ollama",
+]
 [dependency-groups]
 dev = ["pytest", "jupyter"]
 [tool.pytest.ini_options]
